@@ -234,6 +234,9 @@ $lang = array_merge($lang, array(
 	'SERVER_CONFIG'				=> 'Server-Konfiguration',
 	'SCRIPT_PATH'				=> 'Skript-Pfad',
 	'SCRIPT_PATH_EXPLAIN'		=> 'Der Pfad, in dem die phpBB-Dateien abgelegt sind, relativ zum Domainnamen. Z.&nbsp;B. <samp>/phpBB3</samp>.',
+
+	// Errors
+	'INST_ERR_MISSING_SERVER_NAME'	=> 'Du musst einen Domain-Namen angeben.',
 ));
 
 // Default database schema entries...
