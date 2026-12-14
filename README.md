@@ -1,6 +1,6 @@
-Deutsche Sprachdateien für phpBB 3.3.19
+Deutsche Sprachdateien für phpBB 3.3.20
 ---------------------------------------
-Stand: 2026-09-24
+Stand: 2026-12-14
 
 
 Deutsche Übersetzung durch die Übersetzer-Gruppe von phpBB.de
