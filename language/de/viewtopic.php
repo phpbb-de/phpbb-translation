@@ -122,6 +122,7 @@ $lang = array_merge($lang, array(
 		2	=> '%d Beiträge',
 	),
 	'VIEW_UNREAD_POST'		=> 'Erster ungelesener Beitrag',
+	'VOTE_ALREADY_CAST'		=> 'Du hast an dieser Abstimmung bereits teilgenommen.',
 	'VOTE_SUBMITTED'		=> 'Deine Abstimmung wurde erfasst.',
 	'VOTE_CONVERTED'		=> 'Das Ändern der Abstimmung ist bei Umfragen nicht möglich, die konvertiert wurden.',
 

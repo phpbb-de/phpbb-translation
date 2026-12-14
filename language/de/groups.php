@@ -65,6 +65,7 @@ $lang = array_merge($lang, array(
 	'GROUP_JOIN_PENDING_CONFIRM'		=> 'Bist du dir sicher, dass du eine Beitrittsanfrage für diese Gruppe an den Gruppenleiter senden möchtest?',
 	'GROUP_JOINED'						=> 'Du bist der Gruppe erfolgreich beigetreten.',
 	'GROUP_JOINED_PENDING'				=> 'Deine Beitrittsanfrage war erfolgreich. Bitte warte, bis der Gruppenleiter dieser zugestimmt hat und dich in die Gruppe aufnimmt.',
+	'GROUP_LEADER_RESTRICTED'			=> 'Einige Gruppen, bei denen du Gruppenleiter bist, sind hier nicht aufgelistet. Spezielle Gruppen und Gruppen mit administrativen Berechtigungen können nur durch Administratoren im Administrations-Bereich bearbeitet werden.',
 	'GROUP_LIST'						=> 'Benutzer verwalten',
 	'GROUP_MEMBERS'						=> 'Mitglieder der Gruppe',
 	'GROUP_NAME'						=> 'Gruppenname',
@@ -83,6 +84,7 @@ $lang = array_merge($lang, array(
 	'LOGIN_EXPLAIN_GROUP'	=> 'Du musst dich anmelden, um die Gruppendetails anzusehen.',
 
 	'NO_LEADERS'					=> 'Du bist kein Leiter einer Gruppe.',
+	'NOT_ALLOWED_MANAGE_GROUP_ACP'	=> 'Spezielle Gruppen und Gruppen mit administrativen Berechtigungen können nur durch Administratoren im Administrations-Bereich bearbeitet werden.',
 	'NOT_LEADER_OF_GROUP'			=> 'Die gewünschte Aktion kann nicht ausgeführt werden, weil du kein Leiter dieser Gruppe bist.',
 	'NOT_MEMBER_OF_GROUP'			=> 'Die gewünschte Aktion kann nicht ausgeführt werden, weil du kein Mitglied dieser Gruppe bist oder dein Antrag auf Mitgliedschaft noch nicht bestätigt wurde.',
 	'NOT_RESIGN_FROM_DEFAULT_GROUP'	=> 'Du kannst aus deiner Hauptgruppe nicht austreten.',

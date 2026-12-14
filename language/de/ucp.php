@@ -702,6 +702,7 @@ $lang = array_merge($lang, array(
 	),
 
 	'GROUPS_EXPLAIN'	=> 'Benutzergruppen erleichtern den Administratoren die Benutzerverwaltung. Standardmäßig wirst du einer spezifischen Gruppe zugeordnet, deiner Hauptgruppe. Diese Gruppe legt fest, wie dich andere Benutzer sehen, z.&nbsp;B. die Farbe deines Benutzernamens, deinen Avatar oder deinen Rang. Du kannst deine Hauptgruppe ändern, sofern dies die Administratoren erlaubt haben. Du kannst auch anderen Gruppen zugeordnet werden oder das Recht erhalten, anderen Gruppen beizutreten. Durch manche Gruppen erhältst du das Recht, auf zusätzliche Inhalte zuzugreifen oder deine Möglichkeiten werden in anderen Bereichen erweitert.',
+	'GROUPS_MANAGE_EXPLAIN'	=> 'Gruppenleiter können Einstellungen ihrer Gruppen wie Gruppenname, Gruppenbeschreibung, Gruppen-Farbe, Gruppenrang oder Gruppen-Avatar ändern und Mitglieder aufnehmen, entfernen oder freigeben. In Abhängigkeit von deinen Berechtigungen können nicht alle Möglichkeiten verfügbar sein.',
 	'GROUP_LEADER'		=> 'Gruppen-Leiter',
 	'GROUP_MEMBER'		=> 'Mitgliedschaften',
 	'GROUP_PENDING'		=> 'Laufende Beitrittsanfragen',

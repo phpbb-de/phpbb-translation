@@ -138,6 +138,7 @@ $lang = array_merge($lang, array(
 	'USERNAME_BEGINS_WITH'	=> 'Benutzername fängt an mit',
 	'USER_ADMIN'			=> 'Benutzer administrieren',
 	'USER_BAN'				=> 'Sperren',
+	'USER_BANNED'			=> 'Gesperrt',
 	'USER_FORUM'			=> 'Benutzer-Statistik',
 	'USER_LAST_REMINDED'	=> array(
 		0		=> 'Bislang wurde keine Erinnerung versendet',

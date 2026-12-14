@@ -358,7 +358,8 @@ $lang = array_merge($lang, array(
 	'COOKIE_DOMAIN'					=> 'Cookie-Domain',
 	'COOKIE_DOMAIN_EXPLAIN'			=> 'In den meisten Fällen ist die Cookie-Domain optional. Lasse diese leer, wenn du dir unsicher bist.<br><br>Falls du dein Board mit anderer Software integriert hast oder mehrere Domains verwendest, dann kannst du die benötigte Cookie-Domain wie folgt bestimmen: Falls du Domainkombinationen wie <i>example.com</i> und <i>forums.example.com</i> oder auch <i>forums.example.com</i> und <i>blog.example.com</i> verwendest, dann entferne die Subdomains, bis du den gemeinsamen Domainteil gefunden hast; in diesem Beispiel <i>example.com</i>. Nun füge einen Punkt vor den gemeinsamen Domain-Namen und trage das Ergebnis in das Feld ein. In unserem Beispiel würdest du also <i>.example.com</i> einfügen (beachte den Punkt am Anfang).',
 	'COOKIE_NAME'					=> 'Cookie-Name',
-	'COOKIE_NAME_EXPLAIN'			=> 'Dies kann ein beliebiger Wert sein, z.&nbsp;B. eine zufällige Buchstabenkombination. Wenn die übrigen Cookie-Einstellungen geändert werden, sollte der Cookie-Name ebenfalls geändert werden.',
+	'COOKIE_NAME_EXPLAIN'			=> 'Dies kann ein beliebiger Wert sein, z.&nbsp;B. eine zufällige Buchstabenkombination. Erlaubt sind alphanumerische Zeichen, Bindestriche und Unterstriche. Wenn die übrigen Cookie-Einstellungen geändert werden, sollte der Cookie-Name ebenfalls geändert werden.',
+	'COOKIE_NAME_INVALID'			=> 'Der Cookie-Name darf nur alphanumerische Zeichen, Bindestriche und Unterstriche enthalten.',
 	'COOKIE_NOTICE'					=> 'Cookie-Hinweis',
 	'COOKIE_NOTICE_EXPLAIN'			=> 'Wenn aktiviert, wird den Besuchern deines Boards ein Cookie-Hinweis angezeigt. Dies kann abhängig der in deinem Land geltenden rechtlichen Regelungen, des Inhalts deines Boards und der aktivierten Erweiterungen notwendig sein.',
 	'COOKIE_PATH'					=> 'Cookie-Pfad',
@@ -448,7 +449,7 @@ $lang = array_merge($lang, array(
 	'AUTH_PROVIDER_OAUTH_TITLE'					=> 'OAuth',
 	'AUTH_PROVIDER_OAUTH_SECRET'				=> 'Secret',
 
-	'APACHE_SETUP_BEFORE_USE'	=> 'Du musst die Apache-Authentifizierung konfigurieren, bevor diese Methode in phpBB eingestellt wird. Beachte, dass der Benutzername der Apache-Authentifizierung deinem phpBB-Benutzernamen entsprechen muss. Die Apache-Authentifizierung kann nur mit mod_php (nicht mit einer CGI-Version) verwendet werden.',
+	'APACHE_SETUP_BEFORE_USE'	=> 'Du musst die Webserver-Authentifizierung konfigurieren, bevor diese Methode in phpBB eingestellt wird. Der Webserver muss den authentifizierten Benutzernamen in der Variable REMOTE_USER bereitstellen und das gesamte Board muss durch ihn geschützt sein. Beachte, dass der Benutzername der Webserver-Authentifizierung deinem phpBB-Benutzernamen entsprechen muss.',
 
 	'LDAP'							=> 'LDAP',
 	'LDAP_DN'						=> 'LDAP-Basis <var>DN</var>',
@@ -494,7 +495,7 @@ $lang = array_merge($lang, array(
 	'SERVER_NAME'				=> 'Domain-Name',
 	'SERVER_NAME_EXPLAIN'		=> 'Die Domain, auf der das Board läuft (bspw. <samp>phpbb.de</samp>).',
 	'SERVER_PORT'				=> 'Server-Port',
-	'SERVER_PORT_EXPLAIN'		=> 'Der Port, auf dem der Server läuft, für gewöhnlich 80. Ändere den Wert nur, wenn er sich davon unterscheidet.',
+	'SERVER_PORT_EXPLAIN'		=> 'Der Port, auf dem der Server läuft (z.B. "443" für <em>https</em> oder "80" für <em>http</em>). Ändere den Wert nur, wenn er sich davon unterscheidet.',
 	'SERVER_PROTOCOL'			=> 'Server-Protokoll',
 	'SERVER_PROTOCOL_EXPLAIN'	=> 'Dies wird als Server-Protokoll verwendet, wenn diese Einstellungen erzwungen werden. Ansonsten, oder wenn dieses Feld leer ist, werden die Einstellungen für „Sicherer Server“ aus den Cookie-Einstellungen genommen (<samp>http://</samp> oder <samp>https://</samp>).',
 	'SERVER_URL_SETTINGS'		=> 'Server URL-Einstellungen',
