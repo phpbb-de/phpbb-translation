@@ -449,7 +449,7 @@ $lang = array_merge($lang, array(
 	'AUTH_PROVIDER_OAUTH_TITLE'					=> 'OAuth',
 	'AUTH_PROVIDER_OAUTH_SECRET'				=> 'Secret',
 
-	'APACHE_SETUP_BEFORE_USE'	=> 'Du musst die Webserver-Authentifizierung konfigurieren, bevor diese Methode in phpBB eingestellt wird. Der Webserver muss den authentifizierten Benutzernamen in der Variablen REMOTE_USER bereitstellen und das gesamte Board muss durch ihn geschützt sein. Beachte, dass der Benutzername der Webserver-Authentifizierung deinem phpBB-Benutzernamen entsprechen muss.',
+	'APACHE_SETUP_BEFORE_USE'	=> 'Du musst die Webserver-Authentifizierung konfigurieren, bevor diese Methode in phpBB eingestellt wird. Der Webserver muss den authentifizierten Benutzernamen in der Variable REMOTE_USER bereitstellen und das gesamte Board muss durch ihn geschützt sein. Beachte, dass der Benutzername der Webserver-Authentifizierung deinem phpBB-Benutzernamen entsprechen muss.',
 
 	'LDAP'							=> 'LDAP',
 	'LDAP_DN'						=> 'LDAP-Basis <var>DN</var>',
